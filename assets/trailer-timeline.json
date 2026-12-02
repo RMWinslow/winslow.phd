@@ -1,0 +1,700 @@
+{
+  "duration": 76.209,
+  "sampleRate": 22050,
+  "beats": {
+    "1": 1.8,
+    "2": 9.748,
+    "3": 23.132,
+    "4": 38.991,
+    "5": 51.84
+  },
+  "cues": [
+    {
+      "id": "opening_bwahm",
+      "start": 0.0,
+      "end": 1.8,
+      "beat": 1,
+      "caption": "",
+      "segments": [],
+      "voice": null,
+      "sfxEvents": [
+        {
+          "name": "bwahm",
+          "time": 0.15,
+          "sfxStart": 0.12,
+          "description": "Inception-style brass BWAHM plus sub-bass drop"
+        }
+      ]
+    },
+    {
+      "id": "in_a_world",
+      "start": 1.8,
+      "end": 2.484,
+      "beat": 1,
+      "caption": "IN A WORLD...",
+      "segments": [
+        {
+          "text": "In a world...",
+          "start": 1.8,
+          "end": 2.484
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "two_brothers",
+      "start": 2.764,
+      "end": 5.272,
+      "beat": 1,
+      "caption": "With two brothers. At the University of Minnesota.",
+      "segments": [
+        {
+          "text": "With two brothers.",
+          "start": 2.764,
+          "end": 3.622
+        },
+        {
+          "text": "At the University of Minnesota.",
+          "start": 3.782,
+          "end": 5.272
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "two_brothers_detail",
+      "start": 5.432,
+      "end": 9.198,
+      "beat": 1,
+      "caption": "Well, one of them moved to South Dakota, and the other one is still at Minnesota.",
+      "segments": [
+        {
+          "text": "Well, one of them moved to South Dakota, and the other one is still at Minnesota.",
+          "start": 5.432,
+          "end": 9.198
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "meteor",
+      "start": 9.748,
+      "end": 10.697,
+      "beat": 2,
+      "caption": "And then a meteor hit.",
+      "segments": [
+        {
+          "text": "And then a meteor",
+          "start": 9.748,
+          "end": 10.473
+        },
+        {
+          "text": "hit.",
+          "start": 10.493,
+          "end": 10.697
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "meteor",
+          "time": 10.493,
+          "sfxStart": 9.543,
+          "description": "meteor whoosh into explosion boom landing on 'hit'"
+        }
+      ]
+    },
+    {
+      "id": "meteor_peter",
+      "start": 11.147,
+      "end": 15.944,
+      "beat": 2,
+      "caption": "Which is actually great news for Peter—he immediately tries to swab it for extraterrestrial amino acids.",
+      "segments": [
+        {
+          "text": "Which is actually great news for Peter. He immediately tries to swab it for extraterrestrial amino acids.",
+          "start": 11.147,
+          "end": 15.944
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "referee",
+      "start": 16.104,
+      "end": 19.461,
+      "beat": 2,
+      "caption": "Meanwhile, a 34-page referee report hits Robert from Reviewer #2.",
+      "segments": [
+        {
+          "text": "Meanwhile, a thirty-four-page referee",
+          "start": 16.104,
+          "end": 17.869
+        },
+        {
+          "text": "report hits Robert from Reviewer number two.",
+          "start": 17.889,
+          "end": 19.461
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "slam",
+          "time": 17.889,
+          "sfxStart": 17.889,
+          "description": "heavy typewriter slap on 'report'"
+        }
+      ]
+    },
+    {
+      "id": "protein_dinos",
+      "start": 19.621,
+      "end": 22.632,
+      "beat": 2,
+      "caption": "And they ran as fast as they could, from escaped protein dinosaurs.",
+      "segments": [
+        {
+          "text": "And they ran as fast as they could, from escaped",
+          "start": 19.621,
+          "end": 21.714
+        },
+        {
+          "text": "protein dinosaurs.",
+          "start": 21.734,
+          "end": 22.632
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "dino",
+          "time": 21.694,
+          "sfxStart": 21.694,
+          "description": "sci-fi dinosaur roar on 'protein dinosaurs'"
+        }
+      ]
+    },
+    {
+      "id": "twelfth_gear",
+      "start": 23.132,
+      "end": 24.806,
+      "beat": 3,
+      "caption": "And that's when things got knocked into twelfth gear.",
+      "segments": [
+        {
+          "text": "And that's when things got knocked into",
+          "start": 23.132,
+          "end": 24.265
+        },
+        {
+          "text": "twelfth gear.",
+          "start": 24.285,
+          "end": 24.806
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "gear",
+          "time": 24.255,
+          "sfxStart": 24.225,
+          "description": "BWAHM plus 12-step gear-shift rev on 'twelfth gear'"
+        }
+      ]
+    },
+    {
+      "id": "tornado_deans",
+      "start": 24.946,
+      "end": 29.569,
+      "beat": 3,
+      "caption": "A giant tornado of missing citations came—and a rogue consortium of Deans showed up with weapons made from committee service.",
+      "segments": [
+        {
+          "text": "A giant",
+          "start": 24.946,
+          "end": 25.283
+        },
+        {
+          "text": "tornado of missing citations came, and a rogue consortium of",
+          "start": 25.303,
+          "end": 27.814
+        },
+        {
+          "text": "Deans showed up with weapons made from committee service.",
+          "start": 27.834,
+          "end": 29.569
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "tornado",
+          "time": 25.303,
+          "sfxStart": 24.953,
+          "description": "swirling tornado wind peaking on 'tornado'"
+        },
+        {
+          "name": "brass",
+          "time": 27.794,
+          "sfxStart": 27.634,
+          "description": "ominous low brass chord landing on 'Deans'"
+        }
+      ]
+    },
+    {
+      "id": "deans_handle",
+      "start": 29.729,
+      "end": 32.352,
+      "beat": 3,
+      "caption": "And you better bet your bottom dollar that these two brothers know how to handle business.",
+      "segments": [
+        {
+          "text": "And you better bet your bottom dollar that these two brothers know how to handle business.",
+          "start": 29.729,
+          "end": 32.352
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "nonsense_title",
+      "start": 32.632,
+      "end": 38.541,
+      "beat": 3,
+      "caption": "In! \"Winslow Brothers.com Who Are Doctor Brothers in Minnesota From an Asteroid .com .phd: The Website: The Movie.\"",
+      "segments": [
+        {
+          "text": "In!",
+          "start": 32.632,
+          "end": 32.806,
+          "chunk": "IN!"
+        },
+        {
+          "text": "Winslow Brothers dot com...",
+          "start": 32.986,
+          "end": 33.966,
+          "chunk": "WINSLOW BROTHERS.COM"
+        },
+        {
+          "text": "who are doctor brothers...",
+          "start": 34.116,
+          "end": 34.892,
+          "chunk": "WHO ARE DOCTOR BROTHERS"
+        },
+        {
+          "text": "in Minnesota...",
+          "start": 35.012,
+          "end": 35.502,
+          "chunk": "IN MINNESOTA"
+        },
+        {
+          "text": "from an asteroid...",
+          "start": 35.622,
+          "end": 36.235,
+          "chunk": "FROM AN ASTEROID"
+        },
+        {
+          "text": "dot com...",
+          "start": 36.375,
+          "end": 36.773,
+          "chunk": ".COM"
+        },
+        {
+          "text": "dot P-H-D...",
+          "start": 36.883,
+          "end": 37.465,
+          "chunk": ".PHD"
+        },
+        {
+          "text": "The Website:",
+          "start": 37.615,
+          "end": 38.054,
+          "chunk": "THE WEBSITE:"
+        },
+        {
+          "text": "The Movie.",
+          "start": 38.234,
+          "end": 38.541,
+          "chunk": "THE MOVIE"
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "thud",
+          "time": 32.632,
+          "sfxStart": 32.632,
+          "description": "title-card slam on 'IN!'"
+        },
+        {
+          "name": "thud",
+          "time": 32.986,
+          "sfxStart": 32.986,
+          "description": "title-card thud on 'WINSLOW BROTHERS.COM'"
+        },
+        {
+          "name": "thud",
+          "time": 35.012,
+          "sfxStart": 35.012,
+          "description": "title-card thud on 'IN MINNESOTA'"
+        },
+        {
+          "name": "thud",
+          "time": 35.622,
+          "sfxStart": 35.622,
+          "description": "title-card thud on 'FROM AN ASTEROID'"
+        },
+        {
+          "name": "thud",
+          "time": 36.883,
+          "sfxStart": 36.883,
+          "description": "title-card thud on '.PHD'"
+        },
+        {
+          "name": "thud",
+          "time": 37.615,
+          "sfxStart": 37.615,
+          "description": "title-card thud on 'THE WEBSITE:'"
+        },
+        {
+          "name": "thud_big",
+          "time": 38.234,
+          "sfxStart": 38.234,
+          "description": "heavy title slam on 'THE MOVIE'"
+        }
+      ]
+    },
+    {
+      "id": "hold_on",
+      "start": 38.991,
+      "end": 39.91,
+      "beat": 4,
+      "caption": "Hold on, there's more.",
+      "segments": [
+        {
+          "text": "Hold on, there's more.",
+          "start": 38.991,
+          "end": 39.91
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "boom_small",
+          "time": 38.951,
+          "sfxStart": 38.951,
+          "description": "bass-boom stinger into Beat 4"
+        }
+      ]
+    },
+    {
+      "id": "first_contact",
+      "start": 40.01,
+      "end": 42.898,
+      "beat": 4,
+      "caption": "First contact happens? Maybe—Peter wants to be on the list of people NASA calls.",
+      "segments": [
+        {
+          "text": "First contact happens?",
+          "start": 40.01,
+          "end": 40.816
+        },
+        {
+          "text": "Maybe, Peter wants to be on the list of people NASA calls.",
+          "start": 40.836,
+          "end": 42.898
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "ping",
+          "time": 40.01,
+          "sfxStart": 40.01,
+          "description": "sci-fi radar ping on 'First contact'"
+        }
+      ]
+    },
+    {
+      "id": "moon_mars",
+      "start": 43.038,
+      "end": 46.749,
+      "beat": 4,
+      "caption": "Would he go to the Moon? In a heartbeat. Mars? Probably not—he needs to come back.",
+      "segments": [
+        {
+          "text": "Would he go to the Moon?",
+          "start": 43.038,
+          "end": 43.814
+        },
+        {
+          "text": "In a heartbeat.",
+          "start": 43.954,
+          "end": 44.444
+        },
+        {
+          "text": "Mars?",
+          "start": 44.684,
+          "end": 45.032
+        },
+        {
+          "text": "Probably not.",
+          "start": 45.232,
+          "end": 45.783
+        },
+        {
+          "text": "He needs to come back.",
+          "start": 45.963,
+          "end": 46.749
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "copier_cyan",
+      "start": 46.869,
+      "end": 49.625,
+      "beat": 4,
+      "caption": "Also the departmental copier is out of cyan, so nobody can print in color either.",
+      "segments": [
+        {
+          "text": "Also the departmental copier is",
+          "start": 46.869,
+          "end": 48.043
+        },
+        {
+          "text": "out of cyan,",
+          "start": 48.063,
+          "end": 48.492
+        },
+        {
+          "text": "so nobody can print in color either.",
+          "start": 48.512,
+          "end": 49.625
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "printer",
+          "time": 48.492,
+          "sfxStart": 47.542,
+          "description": "angry printer whine, error beeps on 'out of cyan', and zap"
+        }
+      ]
+    },
+    {
+      "id": "copier_error",
+      "start": 49.675,
+      "end": 51.34,
+      "beat": 4,
+      "caption": "Error. Out of cyan.",
+      "segments": [
+        {
+          "text": "Error. Out of cyan.",
+          "start": 49.675,
+          "end": 51.34
+        }
+      ],
+      "voice": "Zira (robotized)",
+      "sfxEvents": []
+    },
+    {
+      "id": "strong_bond",
+      "start": 51.84,
+      "end": 55.491,
+      "beat": 5,
+      "caption": "But let's get back to the brothers, because they have a strong bond. But I'll tell you one thing.",
+      "segments": [
+        {
+          "text": "But let's get back to the brothers, because they have a strong bond.",
+          "start": 51.84,
+          "end": 54.341
+        },
+        {
+          "text": "But I'll tell you one thing.",
+          "start": 54.521,
+          "end": 55.491
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "moon_crash",
+      "start": 55.711,
+      "end": 58.207,
+      "beat": 5,
+      "caption": "The Moon. It's too late. It came crashing into Earth.",
+      "segments": [
+        {
+          "text": "The Moon.",
+          "start": 55.711,
+          "end": 56.089
+        },
+        {
+          "text": "It's too late.",
+          "start": 56.229,
+          "end": 56.79
+        },
+        {
+          "text": "It came crashing into",
+          "start": 56.91,
+          "end": 57.941
+        },
+        {
+          "text": "Earth.",
+          "start": 57.961,
+          "end": 58.207
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "moon_crash",
+          "time": 57.961,
+          "sfxStart": 55.961,
+          "description": "massive rising crescendo, sub-bass crash, and BWAHM on 'Earth'"
+        }
+      ]
+    },
+    {
+      "id": "economy_shambles",
+      "start": 58.857,
+      "end": 61.354,
+      "beat": 5,
+      "caption": "And what do you do then? The economy is in shambles.",
+      "segments": [
+        {
+          "text": "And what do you do then?",
+          "start": 58.857,
+          "end": 59.765
+        },
+        {
+          "text": "The economy is in",
+          "start": 59.925,
+          "end": 60.803
+        },
+        {
+          "text": "shambles.",
+          "start": 60.823,
+          "end": 61.354
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "shambles",
+          "time": 60.803,
+          "sfxStart": 60.803,
+          "description": "dramatic downward crash / slide-whistle-meets-sub-drop on 'shambles'"
+        }
+      ]
+    },
+    {
+      "id": "stumble_ending",
+      "start": 61.674,
+      "end": 65.57,
+      "beat": 5,
+      "caption": "There's two doctors and they're both brothers. There's two brothers and they're both Doctor Winslow.",
+      "segments": [
+        {
+          "text": "There's two doctors and they're both brothers.",
+          "start": 61.674,
+          "end": 63.389,
+          "chunk": "There's two doctors and they're both brothers."
+        },
+        {
+          "text": "There's two brothers and they're both Doctor Winslow.",
+          "start": 63.549,
+          "end": 65.57,
+          "chunk": "There's two brothers and they're both Doctor Winslow."
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "their_website",
+      "start": 65.63,
+      "end": 66.63,
+      "beat": 5,
+      "caption": "And this is their website:",
+      "segments": [
+        {
+          "text": "And this is their website:",
+          "start": 65.63,
+          "end": 66.63,
+          "chunk": "And this is their website:"
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": []
+    },
+    {
+      "id": "winslow_doctors_dot",
+      "start": 66.71,
+      "end": 70.65,
+      "beat": 5,
+      "caption": "WINSLOW.BROTHERS.PHD.MINNESOTA.COM",
+      "segments": [
+        {
+          "text": "Winslow dot brothers, dot P-H-D, dot Minnesota, dot com.",
+          "start": 66.71,
+          "end": 70.65,
+          "chunk": "WINSLOW.BROTHERS.PHD.MINNESOTA.COM"
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "thud",
+          "time": 66.71,
+          "sfxStart": 66.71,
+          "description": "slam on absurd fake domain WINSLOW.BROTHERS.PHD.MINNESOTA.COM"
+        }
+      ]
+    },
+    {
+      "id": "just_called",
+      "start": 71.5,
+      "end": 74.659,
+      "beat": 5,
+      "caption": "It's Just WINSLOW.PHD. It's a website dot com.",
+      "segments": [
+        {
+          "text": "It's just winslow dot P-H-D.",
+          "start": 71.5,
+          "end": 73.153
+        },
+        {
+          "text": "It's a website dot com.",
+          "start": 73.393,
+          "end": 74.659
+        }
+      ],
+      "voice": "David (pitch-shifted, compressed, reverb)",
+      "sfxEvents": [
+        {
+          "name": "schwing",
+          "time": 71.8,
+          "sfxStart": 71.74,
+          "description": "proud metallic SCHWING shine + triumphant sparkle chime on 'WINSLOW.PHD'"
+        },
+        {
+          "name": "sparkle",
+          "time": 74.709,
+          "sfxStart": 74.709,
+          "description": "bright finishing sparkle glint after 'It's a website dot com.'"
+        }
+      ]
+    }
+  ]
+}
